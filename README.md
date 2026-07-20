@@ -1,5 +1,6 @@
 # Reproducing LOVE / AIGVE-60K
 
+[![Logbook](https://img.shields.io/badge/🤗_logbook-read_the_writeup-yellow.svg)](https://huggingface.co/spaces/adamcnoonan/repro-love-aigve60k)
 [![Paper](https://img.shields.io/badge/arXiv-2505.12098-b31b1b.svg)](https://arxiv.org/abs/2505.12098)
 [![Dataset](https://img.shields.io/badge/🤗_dataset-AIGVE--60K-yellow.svg)](https://huggingface.co/datasets/IntMeGroup/AIGVE-60K)
 [![Results](https://img.shields.io/badge/🤗_results-love--repro--aigve60k-yellow.svg)](https://huggingface.co/datasets/adamcnoonan/love-repro-aigve60k)
@@ -74,7 +75,13 @@ Full-resolution [PDF](poster/poster.pdf) (1.52 m × 0.91 m).
 
 ## Per-claim evidence
 
-Each page states the paper's claim verbatim, what was measured, and the verdict.
+📖 **[Read the full writeup as an interactive logbook →](https://huggingface.co/spaces/adamcnoonan/repro-love-aigve60k)**
+
+The logbook is the *chronological* record — each claim's cells appear in the order the
+evidence arrived, including the hypotheses that later got refuted (e.g. the
+"subset variance" explanation for the correspondence gap, and the run that killed it).
+The `docs/` pages below are the *reconciled* version: same evidence, stated as final
+conclusions.
 
 | Doc | Claim |
 |---|---|
