@@ -1,0 +1,1 @@
+{"run":"smoke","aspect":"perception","n":30,"SRCC":0.7364,"PLCC":0.8288,"paper_SRCC":0.7932,"paper_PLCC":0.8259,"gpu":"1x A100-80GB","job":"6a58000fb1669a49bf076130"}

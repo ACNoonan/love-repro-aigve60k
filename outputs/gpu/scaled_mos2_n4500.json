@@ -1,0 +1,1 @@
+{"run":"scaled","aspect":"correspondence","n":4500,"SRCC":0.6491,"PLCC":0.6760,"KRCC":0.4742,"paper_SRCC":0.7466,"paper_PLCC":0.7657,"note":"larger sample LOWER than n=1500 (0.701) -> gap is real, not subset variance","gpu":"1x A100-80GB","job":"6a58d76185d9643ce16d6400"}

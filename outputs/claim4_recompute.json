@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Perceptual quality",
+    "rows": 9000,
+    "used": 9000,
+    "reparse_agreement": 1.0,
+    "recomputed_SRCC": 0.7558,
+    "recomputed_PLCC": 0.7773,
+    "recomputed_KRCC": 0.6241,
+    "authors_stage1_SRCC": 0.755,
+    "authors_stage1_PLCC": 0.78,
+    "paper_stage2_SRCC": 0.7932,
+    "paper_stage2_PLCC": 0.8259
+  },
+  {
+    "name": "Text-video correspondence",
+    "rows": 9000,
+    "used": 9000,
+    "reparse_agreement": 1.0,
+    "recomputed_SRCC": 0.7234,
+    "recomputed_PLCC": 0.7354,
+    "recomputed_KRCC": 0.5843,
+    "authors_stage1_SRCC": 0.693,
+    "authors_stage1_PLCC": 0.71,
+    "paper_stage2_SRCC": 0.7466,
+    "paper_stage2_PLCC": 0.7657
+  }
+]

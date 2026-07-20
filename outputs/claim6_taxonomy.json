@@ -1,0 +1,31 @@
+{
+  "raw_distinct": 26,
+  "normalized_distinct": 24,
+  "normalized_tag_counts": {
+    "complex": 457,
+    "hoi": 263,
+    "view": 180,
+    "colors": 153,
+    "imagination": 147,
+    "human": 138,
+    "scene": 125,
+    "counting": 122,
+    "emotion": 120,
+    "face": 107,
+    "motion direction": 107,
+    "world knowledge": 106,
+    "position": 102,
+    "direction": 102,
+    "single_class": 100,
+    "color_attr": 100,
+    "two_class": 99,
+    "style": 96,
+    "texture": 92,
+    "event order": 83,
+    "linguistic structures": 74,
+    "shapes": 70,
+    "object": 63,
+    "ocr": 44
+  },
+  "claim6_named_present": true
+}

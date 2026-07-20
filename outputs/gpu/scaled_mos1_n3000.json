@@ -1,0 +1,1 @@
+{"run":"scaled","aspect":"perception","n":3000,"SRCC":0.7934,"PLCC":0.8223,"paper_SRCC":0.7932,"paper_PLCC":0.8259,"gpu":"1x A100-80GB","job":"6a58010185d9643ce16d5779"}

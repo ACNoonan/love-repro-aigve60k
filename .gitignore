@@ -1,0 +1,19 @@
+# Downloaded release data — fetch with scripts/fetch_data.sh, never commit
+data_meta/
+ref_metrics/
+ref_metrics_corr/
+ckpt_meta/
+claim5/
+
+# Upstream LOVE clone (cloned by the job drivers at runtime)
+github_love/
+
+# Local tooling / caches
+.cache/
+.trackio/
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

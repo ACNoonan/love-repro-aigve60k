@@ -1,0 +1,1 @@
+{"run":"scaled","aspect":"QA accuracy","n":1500,"accuracy":0.736,"paper_accuracy":0.7869,"checkpoint":"IntMeGroup/LMM4AIGV-QA (closest released; exact LOVE-QA not published)","gpu":"1x A100-80GB","job":"6a58cfe685d9643ce16d6387"}

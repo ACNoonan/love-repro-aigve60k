@@ -1,0 +1,5 @@
+# Local (no-GPU) analyses: scripts/analyze_dataset.py, scripts/recompute_claim4.py
+scipy>=1.11
+
+# Fetching released data and launching HF GPU Jobs (provides the `hf` CLI)
+huggingface_hub>=0.34

@@ -1,0 +1,1 @@
+{"run":"zeroshot","bench":"T2VQA-DB","aspect":"correspondence(zero-shot)","n":1500,"SRCC":0.3577,"PLCC":0.3890,"KRCC":0.2470,"paper_SRCC":0.363,"paper_KRCC":0.252,"gpu":"1x A100-80GB","job":"6a58ce2785d9643ce16d635d"}
